@@ -1,0 +1,25 @@
+{
+  "name": "grindreact",
+  "version": "1.0.0",
+  "description": "\"this is react app\"",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html ",
+    "test": "jest"
+  },
+  "keywords": [
+    "react"
+  ],
+  "author": "nil",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}
